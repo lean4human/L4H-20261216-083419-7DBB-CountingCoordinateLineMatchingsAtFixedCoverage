@@ -1,0 +1,107 @@
+{
+  "clauses": [
+    {
+      "excerpt": "0<\\theta<1",
+      "id": "coverage",
+      "lean_fragment": "0 < θ → θ < 1",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "\\lfloor\\theta q^{d-1}\\rfloor",
+      "id": "size",
+      "lean_fragment": "P.ncard = ⌊θ * (q : ℝ)^(d-1)⌋₊",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "matchings",
+      "id": "matching",
+      "lean_fragment": "P.Pairwise Disjoint",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "coordinate lines",
+      "id": "line",
+      "lean_fragment": "∀ B ∈ P, gkwCube B 1",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "\\log K_{q,\\theta}(d)=(\\theta/q+o(1))q^d\\log d",
+      "id": "asymptotic",
+      "lean_fragment": "Real.log (gkwLineMatchings q d θ) / ((q : ℝ)^d * Real.log d)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "\\theta/q",
+      "id": "coefficient",
+      "lean_fragment": "atTop (𝓝 (θ / (q : ℝ)))",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-c9aea84139c3fd641f3641162e0448c20b431953",
+  "reading": {
+    "en": {
+      "contribution": "Counting coordinate line matchings at a fixed coverage fraction",
+      "credit": "Guo, Kuang and Wang give the estimate after Corollary 1.6 and prove it at the end of Appendix B.",
+      "motivation": "This records how the leading coefficient changes when only a prescribed share of vertices is covered.",
+      "statement": "For each fixed integer $q\\ge 2$ and real $0<\\theta<1$, let $K_{q,\\theta}(d)$ count matchings of exactly $\\lfloor\\theta q^{d-1}\\rfloor$ coordinate lines in $[q]^d$. Then $\\log K_{q,\\theta}(d)/(q^d\\log d)\\to\\theta/q$ as $d\\to\\infty$.",
+      "title": "Counting coordinate line matchings at a fixed coverage fraction"
+    },
+    "zh": {
+      "contribution": "给定覆盖比例的坐标直线匹配计数",
+      "credit": "Guo、Kuang 和 Wang 在推论 1.6 后给出估计，并在附录 B 末段证明。",
+      "motivation": "给出只覆盖指定比例顶点时，匹配数对数的首项系数如何变化。",
+      "statement": "固定整数 $q\\ge 2$ 及实数 $0<\\theta<1$。令 $K_{q,\\theta}(d)$ 为 $[q]^d$ 中恰含 $\\lfloor\\theta q^{d-1}\\rfloor$ 条坐标直线的匹配数。则当 $d\\to\\infty$ 时，$\\log K_{q,\\theta}(d)/(q^d\\log d)\\to\\theta/q$。",
+      "title": "给定覆盖比例的坐标直线匹配计数"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-083419-7DBB-CountingCoordinateLineMatchingsAtFixedCoverage",
+  "review_scope": {
+    "boundary_cases": "Zero and full coverage are excluded. The floor may give zero in small dimensions. Only the tail with dimension at least two affects the limit.",
+    "correspondence": {
+      "conclusion": "For each fixed integer $q\\ge 2$ and real $0<\\theta<1$, let $K_{q,\\theta}(d)$ count matchings of exactly $\\lfloor\\theta q^{d-1}\\rfloor$ coordinate lines in $[q]^d$. Then $\\log K_{q,\\theta}(d)/(q^d\\log d)\\to\\theta/q$ as $d\\to\\infty$.",
+      "correspondence": "The size is a natural floor. The outer cardinality counts unordered families once. Dividing by the positive scale in large dimension turns the relative error into a limit.",
+      "definitions": "A line has one free coordinate taking all $q$ values. A matching is an unordered set of pairwise disjoint lines. Uncovered vertices are allowed. The logarithm is natural.",
+      "hypotheses": "Both the alphabet size and the coverage parameter are fixed before the dimension tends to infinity.",
+      "reviewer": "site-review-AsDByOdQzkvTKhn-U8NVuvcnJ-BR3xuZqZ9GqhMR_tY",
+      "scope": "p. 5, after Corollary 1.6, fixed coverage",
+      "source_statement": "Let $0<\\theta<1$ be fixed. The number $K_{q,\\theta}(d)$ of matchings formed by $\\lfloor\\theta q^{d-1}\\rfloor$ coordinate lines satisfies $\\log K_{q,\\theta}(d)=(\\theta/q+o(1))q^d\\log d$."
+    },
+    "dependencies": "Finite powersets, natural floor, real logarithm and convergence along natural dimensions.",
+    "domains": "A line has one free coordinate taking all $q$ values. A matching is an unordered set of pairwise disjoint lines. Uncovered vertices are allowed. The logarithm is natural.",
+    "nonvacuity": "Fix one free direction and choose the prescribed number from the parallel lines in that direction.",
+    "preparer": "site-publication-c9aea84139c3fd641f3641162e0448c20b431953",
+    "reviewer": "site-review-AsDByOdQzkvTKhn-U8NVuvcnJ-BR3xuZqZ9GqhMR_tY",
+    "source_sha256": "dfccfe8c04a53b921580d3c0f505812522f958a8ef8df450aa5d1b5eaa9cf508",
+    "target_digest": "4ebf0ec31596349193bf027c16be7ea1129ce36f5405c53f9426971ea8fe1446"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Manting Guo",
+      "Peiru Kuang",
+      "Yan Wang"
+    ],
+    "locator": "p. 5, after Corollary 1.6, fixed coverage",
+    "path": "README.md",
+    "prior_credit": "Guo, Kuang and Wang give the estimate after Corollary 1.6 and prove it at the end of Appendix B.",
+    "revision": "c9aea84139c3fd641f3641162e0448c20b431953",
+    "sha256": "dfccfe8c04a53b921580d3c0f505812522f958a8ef8df450aa5d1b5eaa9cf508"
+  },
+  "source_digest": "dfccfe8c04a53b921580d3c0f505812522f958a8ef8df450aa5d1b5eaa9cf508",
+  "sources": {
+    "README.md": {
+      "sha256": "dfccfe8c04a53b921580d3c0f505812522f958a8ef8df450aa5d1b5eaa9cf508"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\nopen Filter Topology\nopen scoped Classical\n\nabbrev GKWPoint (q d : ℕ) := Fin d → Fin q\n\ndef gkwCube {q d : ℕ} (B : Set (GKWPoint q d)) (r : ℕ) : Prop :=\n  ∃ (S : Finset (Fin d)) (a : GKWPoint q d),\n    S.card = r ∧ B = {x | ∀ i, i ∉ S → x i = a i}\n\nnoncomputable def gkwLineMatchings (q d : ℕ) (θ : ℝ) : ℝ :=\n  ({P : Set (Set (GKWPoint q d)) |\n    (∀ B ∈ P, gkwCube B 1) ∧ P.Pairwise Disjoint ∧\n    P.ncard = ⌊θ * (q : ℝ)^(d-1)⌋₊}.ncard : ℝ)\n\ndef wishpool_target_prop : Prop :=\n  ∀ q : ℕ, 2 ≤ q → ∀ θ : ℝ, 0 < θ → θ < 1 →\n    Tendsto (fun d : ℕ =>\n      Real.log (gkwLineMatchings q d θ) / ((q : ℝ)^d * Real.log d))\n      atTop (𝓝 (θ / (q : ℝ)))\n",
+    "state": "preparing",
+    "target_digest": "4ebf0ec31596349193bf027c16be7ea1129ce36f5405c53f9426971ea8fe1446"
+  },
+  "target_id": "proposition"
+}

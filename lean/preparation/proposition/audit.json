@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Zero and full coverage are not claimed and are left out.",
+      "clause": "coverage",
+      "conclusion": "The limit is asserted for every such share.",
+      "definitions": "The share is a real number strictly between zero and one.",
+      "dependencies": "Uses the real numbers of the pinned Mathlib.",
+      "hypotheses": "Both endpoints are excluded, as in the sentence.",
+      "nonvacuity": "Shares strictly inside the interval exist, so the claim is not empty.",
+      "quantifiers": "The share is fixed before the dimension grows.",
+      "scope_and_credit": "The source writes the same two strict inequalities.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "In small dimensions the floor can be zero, which does not affect the limit.",
+      "clause": "size",
+      "conclusion": "Only families with exactly this many lines are counted.",
+      "definitions": "The number is the natural floor of the share times the number of lines in one direction.",
+      "dependencies": "Uses the natural floor of the pinned Mathlib.",
+      "hypotheses": "The floor is taken of a nonnegative real, so it agrees with the usual floor.",
+      "nonvacuity": "For large dimensions the number is positive, so families exist.",
+      "quantifiers": "The number of lines is prescribed exactly, not only bounded.",
+      "scope_and_credit": "The source writes the same floor of the same product.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The empty family satisfies the condition.",
+      "clause": "matching",
+      "conclusion": "Uncovered points are allowed, unlike in a partition.",
+      "definitions": "Two different members must be disjoint sets of points.",
+      "dependencies": "Uses pairwise disjointness of the pinned Mathlib.",
+      "hypotheses": "The family is unordered, so each matching is counted once.",
+      "nonvacuity": "Families of parallel lines satisfy it, so the count is positive.",
+      "quantifiers": "The condition is required for every pair of members.",
+      "scope_and_credit": "The source says matchings, not partitions, which is this condition.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Each line has exactly the alphabet size many points.",
+      "clause": "line",
+      "conclusion": "All members are lines, so the dimension of the parts is one.",
+      "definitions": "A line fixes all coordinates but one, which runs over the alphabet.",
+      "dependencies": "Uses the definition of a coordinate subcube given above the target.",
+      "hypotheses": "The free coordinate may depend on the member.",
+      "nonvacuity": "Lines exist in every positive dimension.",
+      "quantifiers": "Every member of the family is of this form.",
+      "scope_and_credit": "The source speaks of coordinate lines in the same sense.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Small dimensions do not affect a limit along the filter.",
+      "clause": "asymptotic",
+      "conclusion": "The quotient of the logarithm by the scale converges.",
+      "definitions": "The logarithm is the natural logarithm of the count.",
+      "dependencies": "Uses the convergence of a real sequence of the pinned Mathlib.",
+      "hypotheses": "The count is positive in large dimensions, so the quotient is defined.",
+      "nonvacuity": "The quotient is a real number for every large dimension.",
+      "quantifiers": "The limit is along the dimensions tending to infinity.",
+      "scope_and_credit": "The source writes the same estimate with a factor that tends to one.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For a small share the value is small, as expected.",
+      "clause": "coefficient",
+      "conclusion": "The limit equals this value exactly.",
+      "definitions": "The value is the share divided by the alphabet size.",
+      "dependencies": "Uses division of real numbers.",
+      "hypotheses": "The value depends on both fixed parameters only.",
+      "nonvacuity": "The value is positive, so the count grows.",
+      "quantifiers": "One value is claimed for all dimensions in the limit.",
+      "scope_and_credit": "The source prints exactly this coefficient.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "a3da38973072a07d0268c46dd5210430f350476ae9c62c281c311b45936590f8",
+  "repository": "lean4human/L4H-20261216-083419-7DBB-CountingCoordinateLineMatchingsAtFixedCoverage",
+  "reviewer_operation": "site-review-AsDByOdQzkvTKhn-U8NVuvcnJ-BR3xuZqZ9GqhMR_tY",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The sentence fixes the alphabet size and a share strictly between zero and one, counts the matchings formed by the floor of that share times the number of lines in one direction, and gives the logarithm as the share divided by the alphabet size times the number of words times the logarithm of the dimension, up to a factor that tends to one. The target states exactly this limit, with the same quantifiers and the same normalization.",
+  "source_digest": "dfccfe8c04a53b921580d3c0f505812522f958a8ef8df450aa5d1b5eaa9cf508",
+  "target_id": "proposition"
+}
