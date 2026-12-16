@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-083419-7DBB-CountingCoordinateLineMatchingsAtFixedCoverage",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "4ebf0ec31596349193bf027c16be7ea1129ce36f5405c53f9426971ea8fe1446",
+      "source": {
+        "revision": "c9aea84139c3fd641f3641162e0448c20b431953",
+        "path": "README.md",
+        "sha256": "dfccfe8c04a53b921580d3c0f505812522f958a8ef8df450aa5d1b5eaa9cf508",
+        "authors": [
+          "Manting Guo",
+          "Peiru Kuang",
+          "Yan Wang"
+        ],
+        "locator": "p. 5, after Corollary 1.6, fixed coverage",
+        "prior_credit": "Guo, Kuang and Wang give the estimate after Corollary 1.6 and prove it at the end of Appendix B."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each fixed integer $q\\ge 2$ and real $0<\\theta<1$, let $K_{q,\\theta}(d)$ count matchings of exactly $\\lfloor\\theta q^{d-1}\\rfloor$ coordinate lines in $[q]^d$. Then $\\log K_{q,\\theta}(d)/(q^d\\log d)\\to\\theta/q$ as $d\\to\\infty$.",
+          "title": "Counting coordinate line matchings at a fixed coverage fraction",
+          "value": "This records how the leading coefficient changes when only a prescribed share of vertices is covered."
+        },
+        "zh": {
+          "statement": "固定整数 $q\\ge 2$ 及实数 $0<\\theta<1$。令 $K_{q,\\theta}(d)$ 为 $[q]^d$ 中恰含 $\\lfloor\\theta q^{d-1}\\rfloor$ 条坐标直线的匹配数。则当 $d\\to\\infty$ 时，$\\log K_{q,\\theta}(d)/(q^d\\log d)\\to\\theta/q$。",
+          "title": "给定覆盖比例的坐标直线匹配计数",
+          "value": "给出只覆盖指定比例顶点时，匹配数对数的首项系数如何变化。"
+        }
+      }
+    }
+  }
 }
